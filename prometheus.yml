@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 15s # Частота сбора метрик
+
+scrape_configs:
+  - job_name: 'go-microservice'
+    static_configs:
+      - targets: ['app:8080'] # Имя сервиса 'app' и порт из docker-compose
